@@ -1,0 +1,6 @@
+{
+  "name": "The Old Fire Station",
+  "description": "An artisan bakery, specialty café, and on-site craft brewery located in Salford's beautifully converted historic fire station.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
